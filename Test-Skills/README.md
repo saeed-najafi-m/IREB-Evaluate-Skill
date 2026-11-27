@@ -29,6 +29,7 @@ Prompts for Prepare Interview Script: [exploratory interview](Prepare-Interview-
 Prompt for Identify Requirements (original and improved skill): [Identify-Requirements/ireb-requirements-identifier/prompt.md](Identify-Requirements/ireb-requirements-identifier/prompt.md).
 Prompts for the Plan a Workshop retest (skill v1.1.0): [1 complete brief, remote 90 min](Plan%20a%20Workshop/ireb-workshop-plan-v1.1.0/1-ami-remote-90min/prompt.md), [2 without duration and setting](Plan%20a%20Workshop/ireb-workshop-plan-v1.1.0/2-missing-duration-setting/prompt.md), [3 on-site, 6 hours](Plan%20a%20Workshop/ireb-workshop-plan-v1.1.0/3-onsite-full-day/prompt.md).
 Prompts for the Prepare Interview Script retest (skills v1.1.0): [exploratory interview](Prepare-Interview-Script/ireb-exploratory-interview-v1.1.0/1-nihr-frontline-45min/prompt.md), [goal confirmation](Prepare-Interview-Script/ireb-goal-confirmation-interview-v1.1.0/1-verify-programme-owner-60min/prompt.md).
+Prompt for Transcribe Whiteboard Image: [Transcribe-Whiteboard-Image/ireb-workshop-transcription/prompt.md](Transcribe-Whiteboard-Image/ireb-workshop-transcription/prompt.md).
 
 | Use case | Skill | Example | Model / harness | Date | Verdict |
 |---|---|---|---|---|---|
@@ -46,3 +47,4 @@ Prompts for the Prepare Interview Script retest (skills v1.1.0): [exploratory in
 | Plan a Workshop | [ireb-workshop-plan v1.1.0](Plan%20a%20Workshop/ireb-workshop-plan-v1.1.0/3-onsite-full-day) | AMI remote control, complete brief, on-site, 6 hours | Opus 5.5, Claude Code CLI, multi-turn (simulated user: Opus 5.5) | 2026-11-18 | to review |
 | Prepare Interview Script | [ireb-exploratory-interview v1.1.0](Prepare-Interview-Script/ireb-exploratory-interview-v1.1.0/1-nihr-frontline-45min) | NIHR loneliness support, frontline staff, 45 min | Opus 5.5, Claude Code CLI, multi-turn (simulated user: Opus 5.5) | 2026-11-18 | to review |
 | Prepare Interview Script | [ireb-goal-confirmation-interview v1.1.0](Prepare-Interview-Script/ireb-goal-confirmation-interview-v1.1.0/1-verify-programme-owner-60min) | GOV.UK Verify, 3 business-case goals, 60 min | Opus 5.5, Claude Code CLI, multi-turn (simulated user: Opus 5.5) | 2026-11-18 | to review |
+| Transcribe Whiteboard Image | [ireb-workshop-transcription](Transcribe-Whiteboard-Image/ireb-workshop-transcription/output.md) | AWS architecture chalk talk, 1 whiteboard photo | Opus 5.5, Claude Code CLI | 2026-11-27 | to review |

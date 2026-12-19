@@ -1,0 +1,32 @@
+@startuml
+title Robot Vacuum Cleaner - Operating States
+
+state Docked
+state BatteryCheck <<choice>>
+state Cleaning
+state Paused
+state ReturningToDock
+state Charging #FF6666
+state Error
+state Maintenance
+
+Cleaning : do / vacuum floor
+Charging : do / charge battery
+Error : entry / stop motors, show error code
+
+[*] --> Docked
+Docked --> BatteryCheck : start button pressed
+BatteryCheck --> Cleaning : [battery >= 20 %]
+BatteryCheck --> Docked : [battery < 15 %] / show "battery low"
+Cleaning --> Paused : pause button pressed
+Paused --> Cleaning : start button pressed
+Paused --> ReturningToDock : after (10 min)
+Cleaning --> ReturningToDock : when (battery < 15 %)
+Cleaning --> ReturningToDock : all rooms cleaned
+Cleaning --> Error : wheel blocked
+Error --> Paused : error cleared by user
+ReturningToDock --> Charging : dock reached
+Charging --> Docked : battery full
+Maintenance --> Docked : maintenance completed
+
+@enduml
